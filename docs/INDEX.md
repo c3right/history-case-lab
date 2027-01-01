@@ -20,6 +20,8 @@
 
 - [S1B-3 信息释放与互动](./2027-01-01-s1b3-information-and-interaction.md) — 时序、提问、协商与历史偏离，同案对照及暂停说明修订建议。
 
+- [S1B-4 复盘与跨案例迁移](./2027-01-01-s1b4-review-and-transfer.md) — 单案反馈顺序、跨案比较、负迁移与无提示观察。
+
 ## Experiments and qualification
 
 - [第一次候选排序实验](./2026-09-14-history-decision-atom-ranking-experiment-1.md)
