@@ -251,7 +251,7 @@ cases/<case-id>/
 
 项目阶段、当前优先级和下一小步统一维护在：
 
-> `docs/2026-09-14-history-life-simulation-roadmap.md`
+> `docs/2027-01-01-history-simulation-design-roadmap.md`
 
 完成一项关键阶段后：
 
@@ -287,11 +287,4 @@ cases/<case-id>/
 
 ## 21. 当前优先级
 
-截至 2026-09-14：
-
-1. **Starkloff 1918**：Packet Prototype v0.1 已完成；下一步首次闭卷试读。
-2. **IBM / Learson 1962**：Qualified，Packet Feasibility = GREEN-；暂不抢在 Starkloff 试读前开工。
-3. **Hirabayashi 1942**：Qualified，N-Gate = Medium，Packet Feasibility = AMBER-GREEN。
-4. **Donner-Reed 1846**：重切后边缘 Qualified，后置。
-
-当前原则：**先验证第一份产品，再扩大案例数量。**
+2027-01-01 起按[设计深化路线](./docs/2027-01-01-history-simulation-design-roadmap.md)第 1 节接续。Phase 8A 已完成，Phase 8B 真人闭卷试读暂缓。按新路线开展作者侧设计与异质案例审查，不将其计为真人验证。旧路线与会话交接保留历史决定，执行次序以新路线最新状态为准。

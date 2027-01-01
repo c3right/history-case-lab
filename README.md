@@ -35,7 +35,8 @@ D / L / W 定位
 → B/P/N/R 材料设计
 → Packet Feasibility
 → Case Packet Prototype
-→ 闭卷试读
+→ 设计深化与作者侧审查（当前）
+→ 闭卷试读（暂缓）
 → 复盘与迭代
 ```
 
@@ -46,7 +47,8 @@ D / L / W 定位
 - **项目规则**：[AGENTS.md](./AGENTS.md)
 - **迁移与 source-of-truth 说明**：[MIGRATION.md](./MIGRATION.md)
 - **文档目录**：[docs/INDEX.md](./docs/INDEX.md)
-- **项目路线图与当前下一步**：[docs/2026-09-14-history-life-simulation-roadmap.md](./docs/2026-09-14-history-life-simulation-roadmap.md)
+- **当前工作与下一步**：[设计深化路线与跨会话入口](./docs/2027-01-01-history-simulation-design-roadmap.md)，每次续接先看第 1 节。
+- **前期路线图与研究进展**：[docs/2026-09-14-history-life-simulation-roadmap.md](./docs/2026-09-14-history-life-simulation-roadmap.md)
 - **上一个研究会话的归档交接**：[2026-11-09 会话收口与续接说明](./docs/2026-11-09-history-case-lab-session-closeout.md)
 - **案例工作区**：[cases/](./cases/)
 - **可复用模板**：[templates/](./templates/)
@@ -63,7 +65,7 @@ D / L / W 定位
 
 ## 当前案例状态
 
-- **Starkloff / St. Louis 1918** — Qualified；Packet Prototype v0.1 已完成，下一步闭卷试读。
+- **Starkloff / St. Louis 1918** — Qualified；Packet Prototype v0.1 已完成，按设计深化路线推进，真人试读暂缓。
 - **IBM / Vin Learson 1962** — Qualified；Packet Feasibility = GREEN-。
 - **Gordon Hirabayashi 1942** — Qualified；N-Gate = Medium；Packet Feasibility = AMBER-GREEN。
 - **Donner-Reed 1846** — 原切法否决；重切后边缘 Qualified，后置。

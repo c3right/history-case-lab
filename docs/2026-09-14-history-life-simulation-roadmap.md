@@ -1,8 +1,8 @@
 ---
 title: "历史人生模拟阅读项目：路线图与进展"
 date: 2026-09-14
-updated: 2026-11-09
-status: working
+updated: 2027-01-01
+status: historical
 type: synthesis
 topics:
   - history
@@ -22,6 +22,8 @@ language: zh-CN
 ---
 
 # 历史人生模拟阅读项目：路线图与进展
+
+> **2027-01-01 续接更新**：当前任务与后续顺序见[设计深化路线与跨会话入口](./2027-01-01-history-simulation-design-roadmap.md)第 1 节。以下保留 2026 年阶段记录，其中的“下一步”均为当时安排。Phase 8B 暂缓。
 
 > 本笔记只维护**讨论脉络、当前架构、阶段状态和下一步**。具体规则、实验和原型另见：
 >
@@ -329,3 +331,4 @@ v0.1仍不是史料精校版。v0.2前应优先补：
 - **2026-09-14**：完成三案Packet Feasibility Mini-Design；Starkloff=GREEN、IBM=GREEN-、Hirabayashi=AMBER-GREEN。
 - **2026-09-14**：完成第一份Starkloff Case Packet Prototype v0.1；下一步进入首次闭卷试读与产品层反馈。
 - **2026-11-09**：按本会话收口要求补充独立仓库迁移决策、续接文档及四步条件性推进建议；Phase 8B保持未开始。
+- **2027-01-01**：设计深化阶段前移，后续进度转由[设计深化路线与跨会话入口](./2027-01-01-history-simulation-design-roadmap.md)维护。

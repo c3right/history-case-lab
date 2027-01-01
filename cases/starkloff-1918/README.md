@@ -31,7 +31,11 @@ The project does not claim to know the precise private moment when Starkloff cha
 
 ## Next step
 
-**Do not start v0.2 first.** Run the first closed-book test of v0.1 and record whether:
+Follow the [design roadmap](../../docs/2027-01-01-history-simulation-design-roadmap.md). Keep v0.1 intact for S4 editorial comparisons and S6A evidence review. The first reader test is deferred.
+
+## Questions reserved for the future reader test
+
+Record whether:
 
 - the reader feels more than one option is still reasonable at Freeze;
 - the packet leaks an expected answer;
