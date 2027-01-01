@@ -11,6 +11,9 @@
 
 ## Design exploration
 
+- **M1** · [产品目标与设计原则 v1](./2027-01-01-s1c-product-goals-and-design-principles-v1.md) — 三轨关系、设计取舍、验收与后续优先级。
+- [相关理论与既有实践研究](./2027-01-01-s1c-theory-and-practice.md) — S1A 与四份专题的证据综合及未决问题。
+
 - [追加式探索日志](./2027-01-01-history-simulation-exploration-log.md) — S1—S7 共用，按推进顺序追加。
 - [S1A 目标与比较基准](./2027-01-01-s1a-goals-and-comparison.md) — 三种读法、七类目标、三轨优先级与 S1B 查证题。
 

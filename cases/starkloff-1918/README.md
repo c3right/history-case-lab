@@ -33,6 +33,8 @@ The project does not claim to know the precise private moment when Starkloff cha
 
 Follow the [design roadmap](../../docs/2027-01-01-history-simulation-design-roadmap.md). Keep v0.1 intact for S4 editorial comparisons and S6A evidence review. The first reader test is deferred.
 
+See the [M1 design review](../../docs/2027-01-01-s1c-product-goals-and-design-principles-v1.md) sections 5–7. S2A uses the 6–7 October window to classify evidence. For a future blind reader copy, remove the action disclosure from section 8 before testing. Keep the original unchanged.
+
 ## Questions reserved for the future reader test
 
 Record whether:
