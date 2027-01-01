@@ -9,6 +9,11 @@
 - [Decision Atom 正式字段表 v1](./2026-09-14-history-decision-atom-schema-v1.md)
 - [Decision Atom 软评分量表 v1](./2026-09-14-history-decision-atom-scoring-v1.md)
 
+## Design exploration
+
+- [追加式探索日志](./2027-01-01-history-simulation-exploration-log.md) — S1—S7 共用，按推进顺序追加。
+- [S1A 目标与比较基准](./2027-01-01-s1a-goals-and-comparison.md) — 三种读法、七类目标、三轨优先级与 S1B 查证题。
+
 ## Experiments and qualification
 
 - [第一次候选排序实验](./2026-09-14-history-decision-atom-ranking-experiment-1.md)
