@@ -16,6 +16,8 @@
 
 - [S1B-1 课堂与个人阅读](./2027-01-01-s1b1-classroom-and-solo-reading.md) — 个人准备、异议与反馈的证据及 AI 主持边界。
 
+- [S1B-2 历史同理心与角色代入](./2027-01-01-s1b2-historical-empathy-and-perspective.md) — 人称任务比较、史料推断与多视角设计。
+
 ## Experiments and qualification
 
 - [第一次候选排序实验](./2026-09-14-history-decision-atom-ranking-experiment-1.md)
