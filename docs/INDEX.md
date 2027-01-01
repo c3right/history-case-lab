@@ -14,6 +14,8 @@
 - [追加式探索日志](./2027-01-01-history-simulation-exploration-log.md) — S1—S7 共用，按推进顺序追加。
 - [S1A 目标与比较基准](./2027-01-01-s1a-goals-and-comparison.md) — 三种读法、七类目标、三轨优先级与 S1B 查证题。
 
+- [S1B-1 课堂与个人阅读](./2027-01-01-s1b1-classroom-and-solo-reading.md) — 个人准备、异议与反馈的证据及 AI 主持边界。
+
 ## Experiments and qualification
 
 - [第一次候选排序实验](./2026-09-14-history-decision-atom-ranking-experiment-1.md)
