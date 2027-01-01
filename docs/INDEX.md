@@ -18,6 +18,8 @@
 
 - [S1B-2 历史同理心与角色代入](./2027-01-01-s1b2-historical-empathy-and-perspective.md) — 人称任务比较、史料推断与多视角设计。
 
+- [S1B-3 信息释放与互动](./2027-01-01-s1b3-information-and-interaction.md) — 时序、提问、协商与历史偏离，同案对照及暂停说明修订建议。
+
 ## Experiments and qualification
 
 - [第一次候选排序实验](./2026-09-14-history-decision-atom-ranking-experiment-1.md)
